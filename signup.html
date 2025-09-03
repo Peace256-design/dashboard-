@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create an account</title>
+    <link rel="stylesheet" href="signup.css" />
+  </head>
+  <body>
+    <form action="">
+      <div class="signup">
+        <h1>CREATE AN ACCOUNT</h1>
+        <!--personal information-->
+        <div class="personal info">
+          <!--first name -->
+          <div class="first-name">
+            <label for="first-name">First Name</label>
+            <input
+              type="text"
+              name="first-name"
+              id="first-name"
+              placeholder="First Name"
+              required
+            />
+          </div>
+
+          <!--second name-->
+          <div class="second-name">
+            <label for="second-name">Second Name</label>
+            <input
+              type="text"
+              name="second-name"
+              id="second-name"
+              placeholder="Second Name"
+              required
+            />
+          </div>
+        </div>
+        
+        <div class="email">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Email"
+            required
+          />
+        </div>
+
+        <div class="new password">
+          <label for="password">New Password</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="New Password"
+            required
+          />
+        </div>
+
+        <div class="confirmpassword">
+          <label for="confirm-password">Confirm Password</label>
+          <input
+            type="password"
+            name="confirm-password"
+            id="confirm-password"
+            placeholder="Confirm Password"
+            required
+          />
+        </div>
+
+        <div class="submit">
+          <input type="submit" value="Sign up" />
+        </div>
+        <div class="divider">OR</div>
+        <div>
+          <button class="email-button">Continue with Email</button>
+        </div>
+        <div>
+          <h3>Already have an account?</h3>
+          <button class="login">
+            <p>
+              <a href="http://127.0.0.1:5501/dashboard/login.html">Log in</a>
+            </p>
+          </button>
+        </div>
+      </div>
+    </form>
+
+    <footer id="footer">© 2025 Login Form. All rights reserved.</footer>
+  </body>
+</html>

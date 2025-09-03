@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+
+  <body>
+    <form action="">
+      <div>
+        <div class="login">
+          <h2>login</h2>
+
+          <!-- Username field -->
+          <div class="UserName">
+            <label for="Username"></label>
+            <input
+              type="text"
+              name="username"
+              id="Username"
+              placeholder="Username"
+            />
+          </div>
+
+          <!-- password field -->
+          <div class="password">
+            <label for="password"></label>
+            <input
+              type="text"
+              name="password"
+              id="password"
+              placeholder="password"
+            />
+          </div>
+
+          <!-- Submit field -->
+          <div>
+            <label for="Submit"> </label>
+            <input type="submit" name="Submit" id=" Submit" />
+          </div>
+
+          <div class="divider"><p>----------OR----------</p></div>
+          <div>
+            <button class="email-button">Continue with Email</button>
+          </div>
+
+          <div>
+            <h3>Do you have an account?</h3>
+            <button id="signup">
+              <p>
+                <a href="http://127.0.0.1:5501/dashboard/signup.html"
+                  >create one</a
+                >
+              </p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <script>
+        let UserName = document.getElementById("Username");
+        console.log(UserName);
+
+
+    </script>
+  </body>
+</html>
+
+

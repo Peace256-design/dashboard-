@@ -1,0 +1,113 @@
+body {
+  background: linear-gradient(
+    90deg,
+    rgb(244, 31, 31) 0%,
+    rgb(244, 31, 194) 50%,
+    rgb(2, 29, 207) 100%
+  );
+  display: flex;
+  justify-content: center;
+
+  margin-top: 1cm;
+  margin-left: 10cm;
+  flex-direction: column;
+  block-size: 160vh;
+}
+
+.signup {
+  display: flex;
+  justify-content: center;
+  margin-top: 1%;
+  background-color: white;
+  border-radius: 36px;
+
+  height: 20cm;
+  width: 10cm;
+  box-shadow: 2px 2px 2px 0 rgba(0, 0, 0, 0.9), 0 6px 20px 0 rgba(9, 9, 6, 0.9);
+
+  flex-direction: column;
+  align-items: center;
+}
+h1 {
+  display: flex;
+  justify-content: center;
+  font-family: Segoe UI, Tahoma, sans-serif;
+  font-size: large;
+  padding-top: 0%;
+  margin-bottom: 20px;
+}
+form {
+  width: 100%;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #7b2ff2;
+  outline: none;
+}
+.submit input[type="submit"] {
+  background: linear-gradient(90deg, #f41f1f 0%, #f41fc2 50%, #021dcf 100%);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: background 0.2s, transform 0.2s;
+}
+.submit input[type="submit"]:hover {
+  background: linear-gradient(90deg, #021dcf 0%, #f41fc2 50%, #f41f1f 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.id {
+  margin-top: 5cm;
+  text-align: center;
+  font-size: 0.875rem;
+  color: whitesmoke;
+}
+button {
+  background: linear-gradient(90deg, #65d0c4 0%, #5aefc7 100%);
+  border-radius: 10px;
+  height: 7cqb;
+  border: 20px;
+  transition: background 1s, transform 0.2s;
+}
+
+.login {
+  padding-top: 0cqb;
+}
+button:hover {
+  background: linear-gradient(
+    45deg,
+    hwb(60 0% 0%) 0%,
+    #bbff00 50%,
+    #47ff0f 100%
+  );
+  transform: translateY(-2px) scale(1.1);
+}
+footer {
+  color: white;
+  display: flex;
+  align-content: center;
+  padding-left: 1.4cm;
+}
